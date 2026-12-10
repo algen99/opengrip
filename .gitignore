@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+*.log
+*~
+# Grip Gains exports read by the "ref" build: your own records
+grip_gains_sessions_*.csv

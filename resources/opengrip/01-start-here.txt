@@ -1,0 +1,22 @@
+Start here
+
+Q. What does OpenGrip do?
+A. It trains your finger strength for climbing. You hold a load on a training device until you cannot hold it any longer, and OpenGrip times every hold. From those times it learns how long you can hold any load (your force curve), then prescribes each session's load and reps and shows your progress.
+
+Q. What do I need?
+A. A device you can hold a load with, such as a block or a hangboard, and a way to add or remove weight in small steps. Everything else is in the app, which works offline.
+
+Q. How do I add my device?
+A. In Launcher, tap +, give the device a name and choose how you hold it. One hand at a time gives you separate left and right histories. Both hands together gives you one shared history.
+
+Q. What should I do for my first hold?
+A. Choose your device and the hand. Enter a load you think you could hold for about a minute, tap Start first hold and hang on until you fail, then tap Hit failure. A hold of 20 to 240 seconds sets your starting force curve. If it ends outside that range, rest 15 minutes and use the retry load shown in Launcher.
+
+Q. What happens in my first weeks?
+A. The first 30 sessions on each hand are the burn-in: they build your force curve. Launcher offers the zones that still need sessions first, and the burn-in ends when your latest 30 sessions include at least two in each of the five zones. Most metrics appear once it is done.
+
+Q. How do I find my way around?
+A. In Training for climbing, swipe sideways or tap the three dots at the bottom: Launcher starts a session, Recap shows your progress, and Activity log records your climbing. Daily habits sits at the bottom of Launcher. The three-line menu next to the logo switches to Physical training. The gear opens Settings, for units, sounds, saved sessions and backups.
+
+Q. What is the heart at the top?
+A. The rehab timer, for tendonitis. First try different training implements and movements to find the one that hurts the damaged area; with that one, the timer guides you through four sets with a light weight. Nothing is logged.

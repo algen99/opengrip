@@ -1,0 +1,11 @@
+Your records
+
+Q. Where are my records kept?
+A. On this device only: nothing is sent anywhere. In Settings, Save backup writes every session, workout, habit and setting into one file; keep it in Files or a cloud drive. Restore backup brings such a file back, on this device or another, and replaces what is there.
+
+Q. Why add OpenGrip to the Home Screen?
+A. Some phone browsers delete what a website stores after about 7 days of use without a visit, and that would include your records. An app added to the Home Screen keeps them. In the browser, tap Share, then Add to Home Screen (or, in the menu, Install app), and open OpenGrip from its icon from then on: the icon and a browser tab keep separate records.
+
+Q. How do I get a new version?
+A. When you open the app with an internet connection, it checks for one: if there is a new version, a notice at the top asks you to Update or Not now. Not now asks again the next time you open the app. You can also open Settings and tap Check for update. The new version replaces the app's files only: your records stay on this device.
+If the app says a new version could not be installed, its download failed: try again on Wi-Fi, and if it keeps failing, free some storage on the device. Do not clear the browser's data for the app: that would delete your records.

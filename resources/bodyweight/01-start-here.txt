@@ -1,0 +1,14 @@
+Start here
+
+Q. What is Open Bodyweight?
+A. The Physical training side of the app: strength work for push, pull, legs and supplemental exercises, and mobility. You make a program, the Launcher tells you what to do each day, and Recap tracks what you did.
+
+Q. How do I get here and back?
+A. Open the three-line menu next to the logo and choose Physical training; Training for climbing takes you back to grip training. Inside, swipe sideways or tap the three dots at the bottom: Launcher for today's workouts, Recap for your progress, Programming to make programs.
+
+Q. Where do I begin?
+A. Open Programming and choose a category: Push, Pull, Legs, Supplemental or Mobility. Each is programmed and tracked on its own, so you can run one of each at the same time. Start with one or two, at a weekly amount you can recover from.
+If you would rather not make programs, choose Open week in Settings: you set a number of workouts per category each week and choose each day's workout on the Launcher.
+
+Q. What is the heart at the top?
+A. The rehab timer, for tendonitis. First try different training implements and movements to find the one that hurts the damaged area; with that one, the timer guides you through four sets with a light weight. Nothing is logged.

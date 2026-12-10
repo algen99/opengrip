@@ -1,0 +1,25 @@
+Your sessions
+
+Q. How do I start a session?
+A. In Launcher, tap a slice of the ring to pick a zone, then tap it again. The Session page shows the load, the reps, the rest between reps and the total time. Check them and tap Start.
+
+Q. Can I change the load or the reps?
+A. Yes, in Advanced settings on the Session page, before you start: the load, the reps, the rest between reps, and three coefficients that set how much shorter the later reps are than the first (Easier or Harder). The forecast redraws as you change them.
+
+Q. What happens after Start?
+A. You get 20 seconds to get into position, then the first rep starts. The big clock counts down to the rep's target and, past it, counts up. Tap Hit failure when the hold ends; the rest counts down and the next rep starts by itself. After the last rep the session is saved.
+
+Q. What if I need to stop?
+A. Tap End session below the reps, then Tap again to end session. The holds you have done are kept; with no hold yet, nothing is saved. A first hold under 20 seconds stops the session without saving it.
+
+Q. What do I do with a finished session?
+A. Review it on the recap: Save to database keeps it, Discard removes it after you confirm.
+
+Q. What are Sick Day, Nuclear mode and the other squares in Launcher?
+A. Tap a square to see its name, tap again to switch it on or off. Sick Day records your holds but leaves them out of your curve and metrics. Nuclear mode is for a session right after climbing: the targets are adjusted for fatigue. It switches itself on for 90 minutes after you log a climb at RPE 6 or more. Curve convolution runs a session as five holds down your whole curve. Sick Day and Nuclear mode open once the hand has finished its burn-in.
+
+Q. What is a damage probe?
+A. A first hold that falls clearly short of your Capacity growth target can be saved on its own as a damage probe: a sign you are not recovered. The app suggests it when that happens; come back more rested the next day. It opens once your device has 30 sessions after the burn-in.
+
+Q. How do I log my climbing?
+A. In Activity log, enter the type of climbing, how long it lasted and its RPE, from 1 (very easy) to 10 (maximal). A climb at RPE 6 or more switches Nuclear mode on for your next grip session.

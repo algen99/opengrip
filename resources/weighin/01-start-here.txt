@@ -1,0 +1,29 @@
+Start here
+
+Q. What is WeighIn?
+A. A diary for your body weight and your calories. You weigh yourself, log what you eat and how active you are, and WeighIn turns that into a daily calorie budget, a weight trend that looks past day-to-day swings, and a check of your logs against the scale.
+
+Q. How do I get here and back?
+A. Open the three-line menu next to the logo and choose WeighIn; Training for climbing takes you back. The heart at the top is still the rehab timer, and FAQs opens these answers.
+
+Q. What do I set up first?
+A. Nothing on this page: enter today's weight and WeighIn starts. In Settings, under WeighIn, enter your height and sex (used for the resting energy) and, if you like, a goal weight; WeighIn shows how far you are from it. Weights and heights use the units chosen in Settings under General: kg and cm, or lb and inches.
+
+Q. Do I have to weigh in every day?
+A. Weigh in each morning if you can: daily readings let the trend tell a real change from water and food coming and going. On a day without a weigh-in, WeighIn uses your current weight, the latest one you entered.
+
+Q. How does WeighIn estimate what I burn?
+A. Your resting energy comes from a standard formula (Mifflin–St Jeor) using your current weight, your height and sex, and an age of 30. Multiplied by 1.2, the factor for a day without exercise, it gives your daily burn, shown as TDEE. Logged steps and activities are added to it each day, so they are not counted twice.
+WeighIn asks neither your age nor an activity level: the daily correction, from your logs and the scale, adjusts the burn to what you really spend.
+
+Q. What does WeighIn assume about my log?
+A. That about 400 kcal a day go missing from it at first: snacks, oil, drinks, portions a little bigger than weighed. It is only the weight model's starting point: your weigh-ins correct it over time, and it does not change the daily target directly. The 400 kcal is this app's own choice.
+
+Q. How is the page laid out?
+A. It is one long page. From the top: Daily log (calories remaining today), Calorie budget, Food log, Feeding window, Activity log, History, Trends, Feeding window history, Macros, Current streaks and Settings (delete buttons).
+
+Q. How do I log for another day?
+A. Choose the date under Log date at the top of Daily log and tap View date; Today brings you back. Everything you then log, from weigh-ins to food and activity, goes to that date. Dates after today cannot be chosen.
+
+Q. Where are my records kept?
+A. On this device only, in the same database as the rest of OpenGrip: nothing is sent anywhere. Save backup in Settings includes your WeighIn diary, and Restore backup brings it back with everything else.

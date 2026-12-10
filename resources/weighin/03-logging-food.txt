@@ -1,0 +1,40 @@
+Logging food
+
+Q. How do I log a food I weighed?
+A. In Food log, type a food or ingredient in the search and tap Search. Choose the food, enter the grams, the density and the time, and tap Log food. Preview portion shows the calories first, without saving.
+
+Q. What is the density?
+A. Each food has a low and a high calorie value per 100 g, shown in the search results: foods vary, and a richer version (fattier, sweeter, cooked with more oil) is denser. Enter 0 for the low end, 1 for the high end, 0.5 for the middle, or anything in between.
+For most built-in foods the range is about 8% either side of a typical value. The built-in values are this app's own estimates; a package label is more precise for a particular product.
+
+Q. Why do some foods add nothing to Macros?
+A. Some general categories, such as Bread, Fruit or Yogurt, carry calories only. Their calories count fully, but they have no protein, carbs or fat to show. To track macros for such a food, make it a custom density with its macros.
+
+Q. How do I log something I eat often?
+A. Open Recent foods for the last 30 different foods you logged, or Frequent foods for the 30 you log most. Each shows its last portion (Frequent foods: your most usual one); change the grams if you like and tap Add.
+Keeping the density scales that portion's calories and macros to the new weight. A different density recalculates it from the food as it is now.
+
+Q. What is the difference between a custom portion and a custom density?
+A. A custom portion is a fixed serving with a fixed calorie count, such as one bar or one bowl: open Custom foods and densities, enter its name and calories, and tap Add whenever you eat it.
+A custom density is a food you weigh in varying amounts. Give it a name and either a fallback value per 100 g or, better, package labels: under Edit, enter a label's portion in grams and its calories, and WeighIn works out the value per 100 g. With several labels its density range runs from the lowest to the highest. Search for its name (or for custom) to log it by weight. You can keep up to 25.
+Macros are optional for both: grams per serving for a portion, grams per 100 g for a density.
+
+Q. What happens to past entries when I change a custom food?
+A. Nothing. Each entry keeps the name, calories and macros it was logged with; a change applies to what you log afterwards. The same is true when you remove a custom food.
+
+Q. How do I save a meal?
+A. Log its portions first. Then open Saved meals, give the meal a name, tick the portions from that day and tap Save meal. Log meal copies all its portions to the date you view, at the current time. Add portions brings more from the day you view; Remove takes one out.
+
+Q. What if I only know the calories?
+A. Enter them under Quick intake, with the time, and tap Log intake.
+For a guess, open Emergency logging. Single-meal estimate adds a meal of 500 to 2,000 kcal. Full-day estimate sets the whole day's intake, in place of anything logged that day: its slider runs from your lowest to your highest earlier day and starts at your middle (median) day. Check amount shows the number before you save; Enter exact calories lets you type it.
+Logging any food afterwards clears a full-day estimate.
+
+Q. How do I record a day I ate nothing?
+A. Under Emergency logging, tap Mark day as fasted. The day counts as zero calories. It works only on a day with no food logged, and logging food clears it. Clear fast or full-day estimate undoes either.
+
+Q. How do I fix an entry?
+A. Open History and choose the date under Recorded date. Each food and activity is listed by time: Change time moves it, Remove deletes it; then log the right one. History also shows the day's weigh-in, intake, burn and balance.
+
+Q. Can I hide the remove buttons?
+A. Yes. Open Settings, clear Show delete buttons and tap Save settings. The remove buttons for weigh-ins, entries, custom foods, labels and meals disappear until you turn them back on.

@@ -1,0 +1,89 @@
+/* WeighIn (the user, 8 December 2026): the app's own panels over a photo of fruit, chia and vegetable bowls under a
+   deep Lyons Blue wash, with bold white writing as in Physical training. Deep Lyons Blue (≈ #005871) for the buttons,
+   Cameo Pink (≈ #efbbcc) for the highlights.
+   Photo: Healthy Trendy Brunch (Unsplash).jpg, Jannis Brandt, released under CC0 (public domain dedication), scaled;
+   https://commons.wikimedia.org/wiki/File:Healthy_Trendy_Brunch_(Unsplash).jpg. Its credit goes into
+   public/licenses/README.txt when WeighIn goes to Production. */
+body.theme-weighin::before {
+    background:
+        radial-gradient(ellipse at 50% 30%, rgb(0 30 42 / 38%), rgb(0 30 42 / 70%) 75%),
+        linear-gradient(to bottom, rgb(0 30 42 / 50%), rgb(0 30 42 / 22%) 35%, rgb(0 30 42 / 58%)),
+        url("../assets/weighin.jpg") center 45% / cover no-repeat;
+}
+body.theme-weighin, body.theme-weighin :is(main, .top, .panel) {
+    --button: #005871; --accent: #efbbcc; --accent-wash: rgb(239 187 204 / 18%); --gold: #efbbcc; --purple: #005871;
+    --pill-on: #005871; --pill-on-ink: #fff;
+}
+body.theme-weighin :is(main, .panel) { --ink: #fff; --muted: #fff; }
+body.theme-weighin main { font-weight: 700; }
+body.theme-weighin main .chart { font-weight: 400; }
+.theme-weighin .brand-split .open { background: #005871; }
+.theme-weighin .brand-split .grip { background: #efbbcc; color: #00384a; }
+.theme-weighin :is(button, .button):not(.secondary) { box-shadow: 0 6px 16px -6px rgb(0 0 0 / 60%); }
+.theme-weighin main a:not(.button) { color: #fff; }
+.theme-weighin .info[open] summary { background: #005871; border-color: #005871; }
+/* The page's parts. */
+.wi-panel > h2 { margin-bottom: .2rem; }
+.wi-details { border-top: 1px solid var(--border); }
+.wi-panel > .wi-details:first-of-type { border-top: 0; margin-top: 0; }
+.wi-inside { display: grid; gap: .7rem; padding-top: .4rem; }
+.wi-form { margin: 0; }
+.wi-row, .wi-actions, .wi-presets, .wi-date { display: flex; flex-wrap: wrap; align-items: end; gap: .5rem .7rem; }
+.wi-form label:not(.wi-check), .wi-date label { display: grid; gap: .2rem; color: var(--muted); font-size: .9rem; }
+.wi-inline { display: inline-flex; }
+.wi-quiet { min-height: 2.3rem; padding-inline: .9rem; font-size: .9rem; }
+.wi-check { display: inline-flex; align-items: center; gap: .4rem; margin: .2rem .8rem .2rem 0; }
+.wi-check input { min-height: auto; }
+.wi-form fieldset { border: 1px solid var(--border); border-radius: .7rem; margin: 0; padding: .4rem .7rem .6rem; }
+.wi-window, .wi-window-form, .wi-range, .wi-estimate, .wi-adjust { display: grid; gap: .6rem; }
+.wi-slider { display: flex; align-items: center; gap: .6rem; }
+.wi-slider input[type=range] { flex: 1; min-width: 0; }
+.wi-presets button { min-width: 4.4rem; }
+.wi-presets button.on { background: #005871; color: #fff; border-color: #005871; }
+.wi-adjust-head { display: flex; justify-content: space-between; gap: .8rem; padding: .35rem .7rem; border-radius: .5rem;
+    background: rgb(0 88 113 / 85%); color: #fff; font-weight: 800; }
+.wi-adjust-head strong { font-family: ui-monospace, monospace; }
+/* The two compartments relative to the goal: Fat (slow) in Lyons Blue, Glycogen (fast) in Cameo Pink. */
+.wi-split { display: flex; overflow: hidden; border-radius: .45rem; font: 700 .9rem/1 ui-monospace, monospace; }
+.wi-split span { display: flex; align-items: center; min-width: 0; padding: .55rem .6rem; white-space: nowrap; }
+.wi-fat { background: #2f8fa8; color: #fff; }
+.wi-glycogen { background: #efbbcc; color: #00384a; }
+.wi-set { font-size: .9rem; font-weight: 700; }
+.wi-overview-head { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: .6rem; }
+.wi-balance { display: grid; margin-block: .5rem; }
+.wi-balance strong { font-size: clamp(2.6rem, 8vw, 4rem); line-height: 1; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+.wi-balance.over strong { color: #ff8f8f; }
+.wi-progress { display: flex; align-items: center; gap: .7rem; }
+.wi-progress progress { flex: 1; height: .7rem; accent-color: var(--accent); }
+.wi-metrics { grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr)); }
+.wi-metrics .metric strong { font-size: clamp(1rem, 2.2vw, 1.35rem); white-space: normal; }
+.wi-list { display: grid; gap: .3rem; max-height: 28rem; overflow: auto; }
+.wi-list-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .4rem .8rem;
+    padding: .45rem 0; border-bottom: 1px solid var(--border); }
+.wi-list-row > span { display: grid; }
+.wi-entries { list-style: none; margin: 0; padding: 0; }
+.wi-retime { flex-basis: 100%; margin: 0; padding: .2rem 0; border: 0; }
+.wi-retime summary { font-size: .9rem; }
+.wi-sub { padding: .5rem .7rem; border: 1px solid var(--border); border-radius: .7rem; display: grid; gap: .4rem; }
+/* Charts: the app's paper, the series as WeighIn draws them. */
+.wi-figure { margin: .7rem 0 0; }
+.wi-figure figcaption { font-weight: 750; }
+.wi-legend { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .25rem 0; font-size: .85rem; color: var(--muted); }
+.wi-legend span { display: inline-flex; gap: .3rem; align-items: center; }
+.wi-legend i { display: inline-block; width: .8rem; height: .3rem; background: var(--swatch); }
+.wi-chart { min-height: 0; padding: .4rem .3rem .2rem; }
+.wi-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.wi-chart text { fill: #383838; font: 13px "Latin Modern Roman", serif; }
+.wi-chart .grid { stroke: rgb(0 0 0 / 10%); }
+.wi-chart .baseline { stroke: #383838; stroke-dasharray: 4 3; }
+.wi-chart .chart-band { fill: rgb(0 88 113 / 10%); }
+.wi-chart .feeding-track { fill: #ece8df; stroke: rgb(0 0 0 / 12%); }
+.wi-chart .feeding-period { fill: #005871; }
+.wi-chart .feeding-period-label { fill: #fff; font: 700 12px Nunito, sans-serif; }
+.wi-chart .feeding-bite { fill: #b34d72; stroke: #fffdf8; stroke-width: 1.5px; }
+.wi-chart .clock-now { stroke: #b34d72; stroke-dasharray: 3 3; }
+.wi-chart .meal-kcal { paint-order: stroke; stroke: #fffdf8; stroke-width: 3px; pointer-events: none; }
+.wi-chart .series { stroke-width: 2px; vector-effect: non-scaling-stroke; }
+@media (max-width: 600px) { .wi-chart text { font-size: 19px; } }
+.brand-split.weighin .open { background: #005871; }
+.brand-split.weighin .grip { background: #efbbcc; color: #00384a; }

@@ -1,0 +1,40 @@
+Weigh-ins and the daily budget
+
+Q. How do I log my weight?
+A. Open Calorie budget, enter the scale reading and tap Save weight. Each date holds one weigh-in: saving again replaces it, and Remove weigh-in deletes it.
+Weigh yourself once a day, in the morning, in the same conditions. Daily readings let the trend tell a real change from water and food coming and going.
+
+Q. What does the big number in Daily log mean?
+A. Your daily target minus what you have logged today, in kcal. Below zero it reads kcal over target. Next to it are today's intake, the target, the protein logged, the share of calories from sugar, and your steps; +1,000 adds a thousand steps.
+
+Q. How is the daily target worked out?
+A. Your daily burn (TDEE), plus the daily correction once it is active, plus today's logged steps and activities, plus your daily calorie adjustment. The result is kept between 1,200 and 7,000 kcal.
+
+Q. How do I set a surplus or a deficit?
+A. In Calorie budget, move the Daily calorie balance slider (−3,000 to +500 kcal a day) and tap Set adjustment, or tap a preset from −1,000 to +500. Enter an exact adjustment takes a typed number. Negative numbers lower the target to lose weight, positive ones raise it to gain; 0 aims to maintain.
+
+Q. What do Fat and Glycogen mean?
+A. WeighIn splits your weight into two compartments: a slow one that follows your energy balance over weeks (labelled Fat), and a fast one that comes and goes in days with glycogen, water and food in the gut (labelled Glycogen). The labels are a convenience: the scale cannot tell tissues apart.
+With a goal weight in Settings, the coloured bar in Calorie budget shows each compartment's energy compared with the goal, in kcal, and each part's width shows its size. Fat counts about 6,500 kcal for each kg between your slow trend and the goal; Glycogen counts about 2,700 kcal for each kg of fast weight on top of the slow trend. Both factors are this app's own estimates. Set deficit takes you to the adjustment.
+
+Q. What does the goal show?
+A. Below the bar, the energy change needed to reach the goal: the two parts added together with the sign turned round, so negative means you need to eat less than you burn, positive more.
+When your adjustment points the same way, it adds roughly how many days you need at that pace.
+
+Q. What is in the calorie breakdown?
+A. Open Breakdown in Calorie budget. It lists your resting energy (BMR), TDEE, the burn from steps, active time, climbing and other activity, the total burn, your intake, and the balance between intake and the effective burn, and how many of the last 21 days have intake and a weigh-in.
+
+Q. What is the daily correction?
+A. WeighIn checks your logs against the scale. For each of the 21 days before the date you view, it compares the balance your log claims (intake minus burn) with the change in your slow weight trend, counted at 7,700 kcal per kg. The average difference is added to your daily burn.
+If you logged a surplus and your weight held steady, you burn more than estimated, and the correction raises your target. If you logged a deficit and your weight held steady, you probably eat more than you log, and the correction lowers it.
+
+Q. What do Adjustment, Confidence and Effective TDEE show?
+A. Below the adjustment in Calorie budget: Adjustment is the daily correction (until it starts, the tracked days so far out of 14), Effective TDEE is your daily burn with the correction and today's activity, and Confidence is the share of the 21-day window that has intake logged. That confidence rule is this app's own.
+
+Q. When does the correction start?
+A. Once 14 of those 21 days have intake logged and there are at least two weigh-ins. Until then Adjustment shows how many tracked days you have; the correction turns off again when you fall below 14. The 21-day window and the 14-day start are this app's own choices.
+It also shows the effective TDEE, how many of the 21 days have intake and weigh-ins, and, while it is active, the two averages it compares.
+
+Q. Does a day with nothing logged count as zero?
+A. No. A day without food, an estimate or a fast has unknown intake: the weight model leaves it out, and so does the correction. Mark a day as fasted, under Emergency logging in Food log, only when you really ate nothing.
+Any food logged makes the day count as tracked, so log the whole day or none of it.

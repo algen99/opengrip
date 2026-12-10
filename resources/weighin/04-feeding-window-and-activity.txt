@@ -1,0 +1,26 @@
+Feeding window and activity
+
+Q. How do I set a feeding window?
+A. Open Window settings in Feeding window. Choose Eating window, then when it opens: Set times, at a fixed clock time, or First bite, from your first logged food of the day. Choose a length: 16:8, 18:6 and 14:10 give 8, 6 and 10 eating hours (the first number is the fasting hours), or Custom for your own times or minutes. Tap Set window.
+A window that closes after midnight runs on into the next morning.
+
+Q. What is the difference between Strict, Loose and Freestyle?
+A. Strict judges every bite against the window. Loose stops judging at the bite that brings the day to 90% of its logged calories, so a small late snack does not count against you; logging more food can move that point. Freestyle, chosen as the tracking mode, keeps your meal times and overnight fast without a window or a judgement.
+
+Q. What does the feeding chart show?
+A. Your calories adding up through the day, with a step at each logged food and its calories above it, and a line at your daily target. The eating window is shaded; amber dots are judged bites outside it. The strip above it marks the window and your first and last bites on the same 24 hours. On today's chart a dashed line follows the clock.
+Below it: the time since your last bite (and how much of the window that is), the share of calories eaten inside the window, when the last bite was judged, and your overnight fast, from yesterday's last food to today's first.
+
+Q. Where do I see my eating times over weeks?
+A. Feeding window history averages the last 7 and 28 days up to the date you view: eating span, overnight fast, first and last bite, the intake midpoint (when half the day's calories were eaten) and, with a window, the share of days with every judged bite inside it. A chart shows the first bite, last bite and midpoint of each of the 28 days.
+It uses only food logged with a time, quick intake included; a full-day estimate or a fast has no times.
+
+Q. How do I log steps?
+A. In Activity log, tap +1,000 or −1,000, or enter the day's count in thousands and tap Save steps. Each step counts as 0.04 kcal, this app's own estimate, and adds to the day's target.
+
+Q. How do I log a workout or climbing?
+A. Under Timed activity choose Active time (self-paced work such as lifting or gardening) or Climbing, enter the minutes and the time, and tap Log duration. WeighIn counts 1 kcal per kg of body weight per hour for active time and 3.5 for climbing, using your current weight on that date (the latest weigh-in up to it). Both rates are this app's own estimates.
+For an activity whose calories you know, such as a run measured by a watch, enter them under Energy burned and tap Log burned kcal.
+
+Q. How do I avoid counting the same activity twice?
+A. Log each activity once, in one way only. For steady cardio measured by a device, take its steps out of the day's step count and enter only its active calories, not its total: the total includes the resting calories already in your daily burn. For self-paced work, log the minutes as active time and keep your ordinary steps.

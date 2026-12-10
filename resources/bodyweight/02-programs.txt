@@ -1,0 +1,31 @@
+Making a program
+
+Q. How do I make a program?
+A. In Programming, choose a category, then Custom. Set the block length in weeks, then plan one week: on each day, its exercises and their training modes. The block repeats that week for every week it lasts. Then give each exercise your clean rep max and the load, and tap Schedule workouts: they appear on the Launcher.
+
+Q. Is there a ready-made program?
+A. For Pull, yes: Programming, Pull lists guided programs next to Custom, such as First pull-up, built on ring rows, and Pull-up repetition block. Tap ? beside one to read how it works and who it is for.
+
+Q. Which training mode should I choose?
+A. Straight sets is the simplest: a fixed number of sets and reps with a rest between them. The others suit specific goals: EMOM for density, pyramids and ladders for volume near your best, greasing the groove for easy reps through the day, timed holds for supplemental work. Programming lists every mode with how it runs.
+
+Q. How do I choose the exercises?
+A. Pick a variation you can do with clean reps through the full range: an easier one is better than a harder one done badly. The Exercise library in Programming describes each exercise.
+
+Q. Can I change or stop a program?
+A. Yes. Open the block from Recap to change its days, length or loads, to pause it, or to end it.
+
+Q. Do I have to make a program?
+A. No. In Settings, under Programming, choose Open week instead of Daily program. There are no programs then: each week you set how many workouts you aim for in each category, and each day you choose what to train. Programming keeps the guidelines and the exercise library. Switching back brings your programs back as they were.
+
+Q. How does Open week work?
+A. The Launcher shows Current week: a box for each category, with a bar that fills up as you do that category's workouts this week.
+Tap the small box at the top right to set this week's workouts. One slider sets every category from 0 to 7; under Advanced each category has its own, and the first shows the highest of them. A new week starts with last week's numbers.
+Tap a category's box to choose today's workout: pick the exercise and how to train it, tap Choose, and the box shows the workout with Start workout for the rest of the day. It is saved to the calendar and Recap as usual. Until you start it, Change lets you pick another or remove it, and Details sets its sets, reps, rest and load. Each day starts empty.
+The same exercise trained the same way keeps its last details and its progress, for example an EMOM's rounds; a new one starts at 3 sets of 10 with 2 minutes' rest, which Details changes.
+
+Q. Why is an exercise greyed with a tick?
+A. You trained it already this week. Choosing it again shows a note asking you to pick a different one, since the same exercise twice in a week leaves it less time to recover; you can still train it anyway. Frequent, at the top of the list, holds the five exercises of that category you train most, so a usual week needs no scrolling.
+
+Q. How does Mobility count in Open week?
+A. By time under tension, the seconds of all your holds together. A mobility workout is compared with the average of the same exercise's workouts in the four weeks before it: twice the average counts as 2 workouts, half counts as 0.5, in steps of 0.1. Until an exercise has two workouts in those four weeks, each counts as 1.

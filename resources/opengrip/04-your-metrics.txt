@@ -1,0 +1,16 @@
+Your metrics
+
+Q. Where do I see my progress?
+A. Switch to Recap and choose your device. More appears as you log sessions: most metrics after the burn-in. Tap the ? on a card for a short explanation, and This week for your training calendar.
+
+Q. What is the force curve?
+A. The model behind every number: how long you can hold any load. Each dot is a session, the newest boldest. A curve moving right means you got stronger.
+
+Q. Which number matters most?
+A. Integrated performance. It sums your whole curve, power, strength and endurance, into one number. If it rises, you are progressing; if it sags for a while, you may be in a recovery hole.
+
+Q. What are Sustained max force and Cruise endurance load?
+A. Sustained max force is the heaviest load you can genuinely sustain, read from the top of your curve. It reacts fast, so it shows daily ups and downs and fatigue. Cruise endurance load is the load you could hold for 4 minutes: your endurance. It moves more slowly.
+
+Q. How do I know if I am recovered?
+A. Look at how your sessions went against what your curve predicted: above zero you beat it, below zero you fell short. Several sessions below zero in a row suggest a rest. A device set to train FDP or FDS (Settings, Sessions management) also shows the Performance gauge, which ranks each day against your own last 30 days, every FDP and FDS device together.

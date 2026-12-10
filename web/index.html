@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- For an app without a server: its own files only, WebAssembly allowed. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>OpenGrip</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="icon" href="/src/assets/logo-base.svg" type="image/svg+xml">
+<meta name="theme-color" content="#17121f">
+<!-- The app draws its own light and dark (graphs as chosen in Settings): a browser's automatic dark mode must not
+     recolour it. The tag stops it before the first paint; the stylesheet repeats it. -->
+<meta name="color-scheme" content="only light">
+</head>
+<body class="edition-base">
+<div id="app"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

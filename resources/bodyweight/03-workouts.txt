@@ -1,0 +1,28 @@
+Your workouts
+
+Q. How do I do today's workout?
+A. Open Launcher: it shows today's workouts from your programs. Tap Start workout. For straight sets the timer runs each set and the rest between them; for ladders and pyramids, tap Done after each rung or set: a short rest follows (5 seconds unless you change it), then the next one starts by itself, and the longer rest (1 to 5 minutes) runs between one ladder or pyramid and the next. Then enter the reps or seconds you actually completed and save. The workout shows Logged ✓.
+
+Q. What are the premade workouts?
+A. Ready-made workouts at the bottom of the Launcher: tap Premade workouts to see the list. Each shows about how long it takes, then two small bars of three: volume (how many reps) and intensity (how hard). A short one can be hard, a long one easy.
+Open one to read what it is, choose an exercise for each part (a pull, a push, a legs exercise), then tap Start workout. At each step you do the reps shown for each exercise, one after the other, and tap Done. A 30-second rest follows, then the next step starts by itself; between two ladders or pyramids the rest is 2 minutes, and in the EMOM each round starts on the minute. Go now skips a rest. The steps and rests are fixed: that is the workout.
+In the bodyweight ones each step adds 1 pull, 2 push and 5 legs reps: step 1 is 1 pull-up, 2 push-ups and 5 squats, step 2 is 2, 4 and 10. The workout saves itself after the last step; End workout, under More actions, saves the steps done so far.
+A premade workout counts as a workout of the day in each of its categories, so it fills your weekly push, pull and legs targets. Each one can be done once a day, and the exercises you chose are ready the next time.
+
+Q. What counts as a rep?
+A. A clean rep: full range of motion and control, the same standard every time. Count only those. If you change the variation, the range or the equipment, write it in the notes.
+
+Q. How hard should a set be?
+A. Hard sets end close to your clean-rep limit: stop when the next rep would not be clean. Easy practice leaves several reps in reserve. Rest long enough between sets to repeat your effort.
+
+Q. How do I progress?
+A. Follow the program: EMOM and fixed-total reps raise their targets by themselves after a workout done at target, and each guided program says when to move on. Increase your weekly amount slowly, and spread it over more days before adding sets to a day.
+
+Q. How does a mobility workout work?
+A. It runs in its box on the Launcher. Tap Start workout: you get 10 seconds to get into position, then the clock times your hold. Pause and End workout appear in place of Start workout.
+When you need a rest, tap Pause: the hold stops and a rest clock runs. Resume gives you 10 seconds to get back into position, then the hold goes on from where it was.
+Tap End workout when you are done: the total time held is saved. Continue workout, later the same day, adds to that total. In Recap, Yearly volume counts the time held.
+
+Q. How does daily stretching work?
+A. Today's stretches appear on the Launcher, under your stretching streak. Hold each for 10 to 20 deep belly breaths and tap it when it is done: it turns green. Tap its ? for a reminder of how the stretch is done.
+Under the list, Stretches a day sets how many upper-body and lower-body stretches you get each day, at least 1 of each; the usual is 3 and 4. Cat-cow is a movement rather than a hold: one breath each way.

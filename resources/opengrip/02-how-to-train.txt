@@ -1,0 +1,16 @@
+How to train
+
+Q. What is the core rule?
+A. Every hold goes to failure: an RPE of 10, hanging on until you genuinely cannot hold any longer. Tap Hit failure only then, never before. Your force curve is built from these times, so a hold you stop early teaches the app that you are weaker than you are.
+
+Q. What are the five zones?
+A. Each zone is the length of the first hold its load is chosen for. Power about 30–40 seconds, Power/Strength about 55–70, Strength about 90–120, Strength/Endurance about 135–160 and Endurance about 180–240. Heavier loads give shorter holds. Training all five builds strength and endurance together.
+
+Q. Which zone should I train?
+A. The one Launcher raises. It rotates you through the zones so none is left behind. The zone saved with a session is decided by how long your first rep actually lasted, not by the zone you picked.
+
+Q. How often should I train?
+A. One session per hand per day at most. A second session on the same hand that day is an extra session: it is saved, but left out of your curve and graphs. Rest days help: if your holds keep falling short, you are probably tired.
+
+Q. What are the targets during a session?
+A. The Session target is how long your first rep should last at this load. Capacity growth and New max force are goals beyond it: Capacity growth is one second more than your curve predicts, so reaching it means your curve grows; reaching New max force raises your Sustained max force. Later reps have their own targets, shorter as you tire.

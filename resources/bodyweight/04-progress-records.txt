@@ -1,0 +1,10 @@
+Progress and records
+
+Q. Where do I see my progress?
+A. In Recap: this week at a glance, your running blocks, your reps for today, the week, the month and the year, and a card for each exercise. Calendar › opens the training calendar.
+
+Q. Where are my records kept?
+A. On this device only: nothing is sent anywhere. In Settings, Save backup writes every session, workout, habit and setting into one file; keep it in Files or a cloud drive. Restore backup brings such a file back, on this device or another, and replaces what is there.
+
+Q. Why add the app to the Home Screen?
+A. Some phone browsers delete what a website stores after about 7 days of use without a visit, and that would include your records. An app added to the Home Screen keeps them. In the browser, tap Share, then Add to Home Screen (or, in the menu, Install app), and open the app from its icon from then on: the icon and a browser tab keep separate records.

@@ -1,0 +1,26 @@
+Trends, macros and streaks
+
+Q. What are the Fast, Slow and Scale lines?
+A. Scale is what you weighed. Slow is the model's estimate of your lasting body mass, which moves only with your energy balance. Fast adds the short-lived part (water and food in the gut) that comes and goes from day to day, fading by itself unless new weigh-ins say otherwise: it is what the model expects the scale to read.
+Each weigh-in pulls the trend towards the scale, and each day's logged food and activity move it towards the next morning. Both lines are estimates, not measurements.
+
+Q. What do the phase labels mean?
+A. The phase compares Fast with Slow on the date you view. Refeed: short-term weight is more than 0.1 kg (about 0.2 lb) above the slow trend. Deficit: more than 0.1 kg below. Maintenance: within 0.1 kg. Insufficient data: fewer than two weigh-ins in the last seven days.
+Confidence is High when all seven days have a weigh-in, otherwise Partial. The 0.1 kg band and these rules are this app's own choices.
+
+Q. How do I change the dates on the charts?
+A. In Trends, drag the two handles to the first and last logged dates you want and tap Apply chart range. Choose exact chart dates lets you type them; Last 30 logged dates and All history are shortcuts. The charts start with all your history up to the date you view. Tap or hover over a point to read its date and value.
+
+Q. What do the four charts show?
+A. Calories to goal: how many kcal you are above or below your goal weight, coloured by side (it needs a goal weight in Settings). Weight trend: Fast, Slow and Scale. Short-term energy balance: Weighed and Reported, in kcal a day. Daily fine tune: the daily correction on each date once it is active.
+
+Q. What are Weighed and Reported?
+A. Reported is a day's logged intake minus its estimated burn. Weighed comes from the scale: the change in your Fast weight over three days, divided by three and counted at 5,800 kcal per kg, this app's own estimate. Weighed appears on days with a weigh-in, from three days after your first one. The daily correction makes a similar check over 21 days, using the slow trend.
+
+Q. What does the Macros card show?
+A. For the date you view: the protein logged, and how many calories came from foods with and without macro data. The bars show 28 days, each split into protein, fat, other carbs, sugar and alcohol by their share of the calories (4 kcal per g for protein and carbs, 9 for fat, 7 for alcohol); a paler bar means less of that day's food had macros. The dark line is your protein share, averaged so that recent days count more. A table gives the shares over 7 and 28 days.
+Days with a full-day estimate or a fast have no bar. Custom food macros and Custom density macros edit the macros of your custom foods; changes apply to what you log afterwards.
+
+Q. How do streaks work?
+A. Current streaks counts days in a row with a weigh-in, with intake, with both, and with anything logged, showing your current and best run. Today's run stays alive until the day ends if yesterday counted.
+A weigh-in counts towards the weigh-in streaks only if you save it on its own day or the next day. Below the table you see your weigh-in run out of 7 days and your progress to 100 days in a row; the date you first reach 100 is kept, even if you later miss a day or remove a weigh-in.
